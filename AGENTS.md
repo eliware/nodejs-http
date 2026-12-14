@@ -32,7 +32,7 @@ Update focused tests and end-user guides when behavior changes.
 
 Run focused tests first during development. Run one test file with `npm test -- tests/path/to/example.test.mjs`.
 Run multiple test files with `npm test -- tests/path/to/first.test.mjs tests/path/to/second.test.mjs`.
-Prevent repeated full-suite runs during development. Run the full `npm test` suite for final validation before a commit, milestone, or release.
+Prevent repeated full-suite runs during development. Run the full `npm test` suite for final validation before a commit.
 
 Document workflows, startup, configuration, and shutdown behavior. Keep environment variable names, defaults, and requirements aligned with code.
 
@@ -44,7 +44,7 @@ Keep route, asset, build, and deployment guidance aligned with maintained code a
 
 Image: ghcr.io/eliware/nodejs-http
 
-Pull command: docker pull ghcr.io/eliware/nodejs-http:v15.2.2
+Pull command: docker pull ghcr.io/eliware/nodejs-http:v19.0.0
 
 Supported tags: vMAJOR.MINOR.PATCH
 

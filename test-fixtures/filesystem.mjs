@@ -5,7 +5,7 @@ import __moduleApi0 from "../src/backend/metadata/version.mjs";
 const { SUPPORTED_METADATA_VERSION } = __moduleApi0();
 
 export async function createStaticDirectory() {
-  const dir = await mkdtemp(path.join(os.tmpdir(), "gluster-http-static-"));
+  const dir = await mkdtemp(path.join(os.tmpdir(), "nodejs-http-static-"));
   await writeFile(path.join(dir, "index.html"), "<h1>Hello</h1>");
   await writeFile(path.join(dir, "hello.txt"), "hello world");
   await writeFile(path.join(dir, "movie.mp4"), "0123456789");
@@ -26,7 +26,7 @@ export async function addOutsideSecret(publicDir) {
 }
 
 export async function addOutsideFileLink(publicDir, linkPath, content = "secret") {
-  const outside = await mkdtemp(path.join(os.tmpdir(), "gluster-http-outside-"));
+  const outside = await mkdtemp(path.join(os.tmpdir(), "nodejs-http-outside-"));
   const secret = path.join(outside, "secret.txt");
   await writeFile(secret, content);
   try {
@@ -137,7 +137,7 @@ export async function writeHealthMetadata(publicDir, relativePath, value) {
 }
 
 export async function createRequestDirectory() {
-  const publicDir = await mkdtemp(path.join(os.tmpdir(), "gluster-http-request-"));
+  const publicDir = await mkdtemp(path.join(os.tmpdir(), "nodejs-http-request-"));
   await mkdir(path.join(publicDir, "dir"));
   await writeFile(path.join(publicDir, "index.html"), "home");
   await writeFile(path.join(publicDir, "file.txt"), "abcdefghij");

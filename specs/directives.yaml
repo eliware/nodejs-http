@@ -1,4 +1,4 @@
-version: "15.1"
+version: "19.0"
 description: Requirements for the Node.js HTTP repository and web frontend.
 directives:
   - id: E-7100.0

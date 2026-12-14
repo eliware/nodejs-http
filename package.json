@@ -1,13 +1,16 @@
 {
   "name": "@eliware/nodejs-http",
-  "version": "15.2.2",
+  "version": "19.0.0",
   "type": "module",
-  "description": "Node.js HTTP repository and web frontend.",
+  "description": "Web application for browsing Node.js RPM packages, image information, release records, and installation guides.",
   "keywords": [
+    "centos-stream",
+    "epel",
+    "installation-guides",
     "nodejs",
-    "repository",
-    "http",
-    "web"
+    "package-repository",
+    "rpm",
+    "web-application"
   ],
   "private": true,
   "main": "./bin/server.mjs",
@@ -37,21 +40,21 @@
     "node": ">=26"
   },
   "dependencies": {
-    "@eliware/common": "^15.0.1",
-    "fastify": "^5.12.8"
+    "@eliware/common": "^19.0.0",
+    "fastify": "^5.12.9"
   },
   "devDependencies": {
-    "@eliware/test": "^15.2.0",
+    "@eliware/test": "^19.0.0",
     "chrome-launcher": "^1.2.3",
     "css-loader": "^7.1.5",
     "css-minimizer-webpack-plugin": "^8.0.0",
-    "lighthouse": "^13.6.0",
+    "lighthouse": "^13.8.0",
     "mini-css-extract-plugin": "^2.10.2",
-    "oxlint": "^1.94.0",
-    "prettier": "^3.10.1",
-    "puppeteer": "^25.18.1",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
+    "puppeteer": "^26.1.0",
     "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.1"
+    "webpack-cli": "^7.3.3"
   },
   "jest": {
     "testEnvironment": "node",
@@ -109,7 +112,7 @@
     ]
   },
   "allowScripts": {
-    "puppeteer@25.18.1": true,
+    "puppeteer@26.1.0": true,
     "unrs-resolver": false
   }
 }

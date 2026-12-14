@@ -9,7 +9,7 @@ test("records request totals and renders escaped labels", () => {
   const metrics = renderMetrics();
   expect(metrics).toContain("nodejs_repository_http_requests_total");
   expect(metrics).toContain('status="200"');
-  expect(metrics).toContain('GET",path="/quoted\\\"path');
+  expect(metrics).toContain('GET",path="/quoted\\"path');
   expect(metrics).toContain('method="-",path="/"');
   expect(metrics).toContain("nodejs_repository_http_response_bytes_total");
 });

@@ -1,5 +1,12 @@
 # Release Notes
 
+## 19.0.0 — 2026-12-14
+
+### Changed
+
+- Set the approved package description and keywords for repository discovery.
+- Update dependencies and repository validation guidance for the 19.0.0 development version.
+
 ## 15.2.2 — 2026-11-20
 
 ### Added

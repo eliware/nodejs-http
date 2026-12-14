@@ -2,7 +2,7 @@
 
 ## @eliware/nodejs-http [![License](https://img.shields.io/github/license/eliware/nodejs-http)](https://github.com/eliware/nodejs-http/blob/main/LICENSE) [![CI](https://github.com/eliware/nodejs-http/actions/workflows/ci.yaml/badge.svg)](https://github.com/eliware/nodejs-http/actions/workflows/ci.yaml)
 
-Node.js HTTP repository and web frontend.
+Web application for browsing Node.js RPM packages, image information, release records, and installation guides.
 
 ## Table of Contents
 
@@ -15,7 +15,6 @@ Node.js HTTP repository and web frontend.
 - [Troubleshooting](#troubleshooting)
 - [Security](#security)
 - [Configuration](#configuration)
-- [Operations](#operations)
 - [Routes](#routes)
 - [Assets](#assets)
 - [Development server](#development-server)
@@ -61,10 +60,6 @@ Attach published repository data as read-only. Keep credentials, private content
 
 See the [configuration reference](docs/CONFIGURATION.md) for environment variables, defaults, and runtime behavior.
 
-## Operations
-
-See [local usage](docs/usage.md) for startup and container commands. See [metadata integration](docs/METADATA-INTEGRATION.md) for readiness requirements.
-
 ## Routes
 
 See [HTTP routes](docs/WEB-APPLICATION.md) for pages, repository files, health checks, and API behavior.
@@ -84,6 +79,8 @@ Run `npm run build` to create browser assets in `dist/`. The container builds an
 ## Deployment
 
 The public image is `ghcr.io/eliware/nodejs-http`. The workflow publishes a version tag that matches `package.json`. Publication does not deploy the application. See [container operations](docs/usage.md#container-operations) for local builds.
+
+See [local usage](docs/usage.md) for startup commands and [metadata integration](docs/METADATA-INTEGRATION.md) for readiness requirements.
 
 ## Support
 

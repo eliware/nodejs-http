@@ -16,7 +16,10 @@ services:
         - CMD
         - node
         - -e
-        - "fetch('http://127.0.0.1:7100/ready').then(response => { if (!response.ok) process.exitCode = 1; }).catch(() => { process.exitCode = 1; })"
+        - >-
+          fetch('http://127.0.0.1:7100/ready').then(response => {
+            if (!response.ok) process.exitCode = 1;
+          }).catch(() => { process.exitCode = 1; })
       interval: 30s
       timeout: 5s
       retries: 3
