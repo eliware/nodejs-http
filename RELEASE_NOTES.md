@@ -8,6 +8,7 @@
 - Update dependencies and repository validation guidance for the 19.0.0 development version.
 - Make Lighthouse test commands work across Windows and POSIX command shells.
 - Clarify the current package version and latest stable image release in the web application guide.
+- Link blog metadata guidance to the current packaging release contract.
 
 ## 15.2.2 — 2026-11-20
 

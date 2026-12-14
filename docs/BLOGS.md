@@ -6,7 +6,7 @@ Each post uses the packaging repository metadata contract. Set `metadata_version
 - Provide every required value. Do not infer missing values.
 - Reject the legacy `meta_version` field.
 - Reject unknown fields to keep the public contract stable.
-- Follow the packaging repository [metadata migration rules](https://github.com/eliware/nodejs-packaging/blob/main/docs/METADATA.md) when the schema changes.
+- Follow the packaging repository [release contract](https://github.com/eliware/nodejs-packaging/blob/main/docs/RELEASE-CONTRACT.md) for published metadata schema and validation rules.
 
 ## Canonical schema
 
