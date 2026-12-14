@@ -10,6 +10,6 @@ Run `npm run screenshots` to save images under `artifacts/e2e-screenshots/`. Set
 
 Run `npm run lighthouse` to save HTML and JSON reports under `artifacts/lighthouse/`. The command audits the same eight pages on desktop by default. Set `LIGHTHOUSE_OUTPUT_DIR` to change the output directory. Set `LIGHTHOUSE_FORM_FACTOR=mobile` to use a 390 by 844 mobile viewport.
 
-Set `LIGHTHOUSE_THROTTLING=provided` to use observed network conditions. Set it to `simulate` to use simulated network throttling. Run `npm run test:e2e:lighthouse:provided`, `npm run test:e2e:lighthouse:simulated`, `npm run test:e2e:lighthouse:mobile`, or `npm run test:e2e:lighthouse:mobile:simulated` to use these presets.
+Set `LIGHTHOUSE_THROTTLING=provided` to use observed network conditions. Set it to `simulate` to use simulated network throttling. Run `npm run test:e2e:lighthouse:provided`, `npm run test:e2e:lighthouse:simulated`, `npm run test:e2e:lighthouse:mobile`, or `npm run test:e2e:lighthouse:mobile:simulated` to use these options. These commands pass options through Node.js and work in Windows and POSIX command shells.
 
 Install dependencies with `npm ci` before you run browser checks. Puppeteer uses its downloaded Chrome browser unless `CHROME_PATH` or a supported system browser is available.
