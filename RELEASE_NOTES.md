@@ -6,6 +6,8 @@
 
 - Set the approved package description and keywords for repository discovery.
 - Update dependencies and repository validation guidance for the 19.0.0 development version.
+- Make Lighthouse test commands work across Windows and POSIX command shells.
+- Clarify the current package version and latest stable image release in the web application guide.
 
 ## 15.2.2 — 2026-11-20
 

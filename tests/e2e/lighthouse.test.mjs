@@ -72,6 +72,20 @@ test("uses mobile settings and configured report options", async () => {
   );
 });
 
+test("uses command presets without overriding explicit environment settings", async () => {
+  const { options, runAudit } = createOptions({
+    LIGHTHOUSE_FORM_FACTOR: "desktop",
+    LIGHTHOUSE_THROTTLING: "provided",
+  });
+  options.environment.LIGHTHOUSE_FORM_FACTOR = "mobile";
+  options.environment.LIGHTHOUSE_THROTTLING = "simulate";
+  await runLighthouse(options);
+  expect(runAudit).toHaveBeenCalledWith(
+    "https://nodejs.eliware.org/",
+    expect.objectContaining({ formFactor: "mobile", throttlingMethod: "simulate" }),
+  );
+});
+
 test("rejects missing Lighthouse results and still closes Chrome", async () => {
   const { options, chrome, runAudit } = createOptions({});
   runAudit.mockResolvedValueOnce(undefined);

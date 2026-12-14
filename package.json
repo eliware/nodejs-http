@@ -31,10 +31,10 @@
     "lighthouse": "node bin/e2e/lighthouse.mjs",
     "screenshots": "node bin/e2e/site-screenshots.mjs",
     "test:e2e:lighthouse": "npm run lighthouse",
-    "test:e2e:lighthouse:provided": "LIGHTHOUSE_THROTTLING=provided node bin/e2e/lighthouse.mjs",
-    "test:e2e:lighthouse:simulated": "LIGHTHOUSE_THROTTLING=simulate node bin/e2e/lighthouse.mjs",
-    "test:e2e:lighthouse:mobile": "LIGHTHOUSE_FORM_FACTOR=mobile LIGHTHOUSE_THROTTLING=provided node bin/e2e/lighthouse.mjs",
-    "test:e2e:lighthouse:mobile:simulated": "LIGHTHOUSE_FORM_FACTOR=mobile LIGHTHOUSE_THROTTLING=simulate node bin/e2e/lighthouse.mjs"
+    "test:e2e:lighthouse:provided": "node bin/e2e/lighthouse.mjs --throttling=provided",
+    "test:e2e:lighthouse:simulated": "node bin/e2e/lighthouse.mjs --throttling=simulate",
+    "test:e2e:lighthouse:mobile": "node bin/e2e/lighthouse.mjs --form-factor=mobile --throttling=provided",
+    "test:e2e:lighthouse:mobile:simulated": "node bin/e2e/lighthouse.mjs --form-factor=mobile --throttling=simulate"
   },
   "engines": {
     "node": ">=26"

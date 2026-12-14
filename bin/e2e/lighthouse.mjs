@@ -13,8 +13,18 @@ const config = browserConfigModule({
   fileExists: existsSync,
   userId: process.getuid?.(),
 });
+const preset = Object.fromEntries(
+  process.argv.slice(2).map((argument) => {
+    const [name, value] = argument.replace(/^--/, "").split("=", 2);
+    return [name, value];
+  }),
+);
 await lighthouseModule().runLighthouse({
-  environment: process.env,
+  environment: {
+    ...process.env,
+    ...(preset["form-factor"] ? { LIGHTHOUSE_FORM_FACTOR: preset["form-factor"] } : {}),
+    ...(preset.throttling ? { LIGHTHOUSE_THROTTLING: preset.throttling } : {}),
+  },
   logger: console,
   fs: { mkdir, writeFile },
   paths: { join, resolve },
