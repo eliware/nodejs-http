@@ -13,13 +13,12 @@ function renderSitemap(posts, repositoryPaths) {
       lastmod: post.updated_at,
     })),
   ];
-  const uniqueUrls = urls.filter((entry, index, all) => {
+  const seen = new Set();
+  const uniqueUrls = urls.filter((entry) => {
     const value = typeof entry === "string" ? entry : entry.url;
-    return (
-      all.findIndex(
-        (candidate) => (typeof candidate === "string" ? candidate : candidate.url) === value,
-      ) === index
-    );
+    if (seen.has(value)) return false;
+    seen.add(value);
+    return true;
   });
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${uniqueUrls
     .map(
