@@ -1,4 +1,5 @@
 import { expect, test } from "@jest/globals";
+import { APP_VERSION } from "../../../../src/backend/app-version.mjs";
 import __moduleApi0 from "../../../../src/backend/blog/page/renderer.mjs";
 const { renderBlogPage } = __moduleApi0();
 
@@ -31,7 +32,7 @@ test("fills blog templates for article, category, and index pages", () => {
   expect(articlePage).toContain("true||blog-article-page");
   expect(articlePage).toContain("host-1");
   expect(articlePage).toContain("2026");
-  expect(articlePage).toContain("19.0.0");
+  expect(articlePage).toContain(APP_VERSION);
   expect(articlePage).not.toContain("__ASSET_VERSION__");
   expect(articlePage).not.toContain("__COPYRIGHT_YEAR__");
   expect(articlePage).not.toContain("__APP_VERSION__");
