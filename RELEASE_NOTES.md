@@ -6,6 +6,10 @@
 
 - Update npm dependencies and the shared validation package to version 20.1.0.
 
+### Fixed
+
+- Process sitemap URLs in linear time when removing duplicates.
+
 ## 19.0.0 — 2026-12-14
 
 ### Changed

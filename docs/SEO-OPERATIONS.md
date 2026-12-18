@@ -1,6 +1,6 @@
 # Sitemap and browser checks
 
-The application generates `/sitemap.xml` from public pages, repository directories, and published blog posts. It generates canonical URLs from the configured site URL. Check sitemap output after changing route names or the production hostname.
+The application generates `/sitemap.xml` from public pages, repository directories, and published blog posts. It removes duplicate URLs and uses `https://nodejs.eliware.org` as the site URL. Check sitemap output after changing route names or the production hostname.
 
 Set `E2E_BASE_URL` to a running website URL before you run browser checks. The default URL is `https://nodejs.eliware.org`. The scripts do not start the application.
 
